@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lu5lsDsEJLM=",
+  "success": true,
+  "projectFilePath": "C:\\CleanArchitecture\\src\\TFC\\TFC.Domain\\TFC.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kofpe\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

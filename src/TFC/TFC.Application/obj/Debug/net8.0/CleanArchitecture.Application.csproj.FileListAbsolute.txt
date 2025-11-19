@@ -1,0 +1,15 @@
+C:\TFC\src\TFC\TFC.Application\bin\Debug\net8.0\TFC.Application.deps.json
+C:\TFC\src\TFC\TFC.Application\bin\Debug\net8.0\TFC.Application.dll
+C:\TFC\src\TFC\TFC.Application\bin\Debug\net8.0\TFC.Application.pdb
+C:\TFC\src\TFC\TFC.Application\bin\Debug\net8.0\TFC.Domain.dll
+C:\TFC\src\TFC\TFC.Application\bin\Debug\net8.0\TFC.Domain.pdb
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.csproj.AssemblyReference.cache
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.AssemblyInfoInputs.cache
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.AssemblyInfo.cs
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.csproj.CoreCompileInputs.cache
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\CleanArc.03AFA812.Up2Date
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.dll
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\refint\TFC.Application.dll
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\TFC.Application.pdb
+C:\TFC\src\TFC\TFC.Application\obj\Debug\net8.0\ref\TFC.Application.dll

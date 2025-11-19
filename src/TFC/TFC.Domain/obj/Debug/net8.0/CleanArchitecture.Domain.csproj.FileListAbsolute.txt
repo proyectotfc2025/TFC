@@ -1,0 +1,12 @@
+C:\TFC\src\TFC\TFC.Domain\bin\Debug\net8.0\TFC.Domain.deps.json
+C:\TFC\src\TFC\TFC.Domain\bin\Debug\net8.0\TFC.Domain.dll
+C:\TFC\src\TFC\TFC.Domain\bin\Debug\net8.0\TFC.Domain.pdb
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.csproj.AssemblyReference.cache
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.AssemblyInfoInputs.cache
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.AssemblyInfo.cs
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.csproj.CoreCompileInputs.cache
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.dll
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\refint\TFC.Domain.dll
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\TFC.Domain.pdb
+C:\TFC\src\TFC\TFC.Domain\obj\Debug\net8.0\ref\TFC.Domain.dll

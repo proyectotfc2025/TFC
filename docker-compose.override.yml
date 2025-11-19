@@ -1,0 +1,33 @@
+version: '3.4'
+
+services:
+  TFCdb:
+    container_name: TFCdb
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=TFC
+    restart: always
+    volumes:
+      - ./.containers/database:/var/lib/postgresql/data/
+    ports:
+      - 5432:5432
+
+  TFCapi:
+    container_name: TFCapi
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5000
+      - "ConnectionStrings__ConnectionString=Host=TFCdb;Port=5432;Database=TFC;Username=postgres;Password=postgres;"
+    depends_on:
+      - TFCdb
+    ports:
+      - 80:5000
+
+  serilogseq:
+    container_name: serilogseq
+    environment:
+      - ACCEPT_EULA=Y
+    ports:
+      - 5341:5341
+      - 8081:80
